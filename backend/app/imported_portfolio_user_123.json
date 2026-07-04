@@ -1,0 +1,572 @@
+[
+  {
+    "symbol": "AMD",
+    "name": "Advanced Micro Devices Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 21.5436,
+    "avg_cost": 398.28390696540964,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "AMZN",
+    "name": "Amazon.com Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 10.476,
+    "avg_cost": 216.14738449789996,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ARM",
+    "name": "Arm Holdings plc",
+    "exchange": "NASDAQ",
+    "quantity": 18.0,
+    "avg_cost": 436.38661440000004,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "BG",
+    "name": "Bunge Global S.A.",
+    "exchange": "NYSE",
+    "quantity": 5.0,
+    "avg_cost": 100.358,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "CAT",
+    "name": "Caterpillar Inc.",
+    "exchange": "NYSE",
+    "quantity": 8.0,
+    "avg_cost": 643.007715,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "CM.TO",
+    "name": "Canadian Imperial Bank of Commerce",
+    "exchange": "TSX",
+    "quantity": 5.0,
+    "avg_cost": 94.35,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GD",
+    "name": "General Dynamics Corp.",
+    "exchange": "NYSE",
+    "quantity": 2.0,
+    "avg_cost": 252.665,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GE",
+    "name": "GE Aerospace",
+    "exchange": "NYSE",
+    "quantity": 1.0,
+    "avg_cost": 131.01,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GEHC",
+    "name": "GE HealthCare Technologies Inc",
+    "exchange": "NASDAQ",
+    "quantity": 0.3333,
+    "avg_cost": 72.78319800000001,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GEV",
+    "name": "GE Vernova Inc.",
+    "exchange": "NYSE",
+    "quantity": 0.25,
+    "avg_cost": 192.8632135,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc (Class A)",
+    "exchange": "NASDAQ",
+    "quantity": 2.648,
+    "avg_cost": 180.75528700906344,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "INTC",
+    "name": "Intel Corporation",
+    "exchange": "NASDAQ",
+    "quantity": 5.0,
+    "avg_cost": 68.056,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "exchange": "NYSE",
+    "quantity": 10.0,
+    "avg_cost": 201.779,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "KTOS",
+    "name": "Kratos Defense & Security Solutions Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 5.0,
+    "avg_cost": 35.184,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "LIT",
+    "name": "Global X Funds - Lithium Btry ETF",
+    "exchange": "NYSE",
+    "quantity": 29.0,
+    "avg_cost": 106.29310344827586,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "LMT",
+    "name": "Lockheed Martin Corporation",
+    "exchange": "NYSE",
+    "quantity": 5.0,
+    "avg_cost": 461.326,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "MRSH",
+    "name": "Marsh",
+    "exchange": "NYSE",
+    "quantity": 4.0,
+    "avg_cost": 200.905,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "NUE",
+    "name": "Nucor Corp.",
+    "exchange": "NYSE",
+    "quantity": 5.0,
+    "avg_cost": 155.94400000000002,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "NVDA",
+    "name": "NVIDIA Corp",
+    "exchange": "NASDAQ",
+    "quantity": 51.0,
+    "avg_cost": 28.67450980392157,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "QCOM",
+    "name": "QUALCOMM Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 68.8304,
+    "avg_cost": 312.4831747846882,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "TD.TO",
+    "name": "The Toronto-Dominion Bank",
+    "exchange": "TSX",
+    "quantity": 5.3647,
+    "avg_cost": 154.61069584506123,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "TEVA",
+    "name": "Teva Pharmaceutical Industries Ltd.",
+    "exchange": "NYSE",
+    "quantity": 120.0,
+    "avg_cost": 28.254458993333333,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "VMC",
+    "name": "Vulcan Materials Co",
+    "exchange": "NYSE",
+    "quantity": 5.0,
+    "avg_cost": 242.32,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "AMZN",
+    "name": "Amazon.com Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 20.0,
+    "avg_cost": 231.55349999999999,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ARM",
+    "name": "Arm Holdings plc",
+    "exchange": "NASDAQ",
+    "quantity": 35.0,
+    "avg_cost": 272.8805362714286,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "BAC",
+    "name": "Bank Of America Corp.",
+    "exchange": "NYSE",
+    "quantity": 22.0,
+    "avg_cost": 65.43434,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "EFA",
+    "name": "iShares MSCI EAFE ETF",
+    "exchange": "NYSE",
+    "quantity": 4.5091,
+    "avg_cost": 128.6239056130935,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "Alphabet Inc (Class A)",
+    "exchange": "NASDAQ",
+    "quantity": 20.0,
+    "avg_cost": 188.473,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "JPM",
+    "name": "JPMorgan Chase & Co.",
+    "exchange": "NYSE",
+    "quantity": 18.0,
+    "avg_cost": 167.9688888888889,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "LIT",
+    "name": "Global X Funds - Lithium Btry ETF",
+    "exchange": "NYSE",
+    "quantity": 32.0,
+    "avg_cost": 106.9953125,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "MRK",
+    "name": "Merck & Company Inc.",
+    "exchange": "NYSE",
+    "quantity": 8.8556,
+    "avg_cost": 138.52358384525044,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "MRP",
+    "name": "Millrose Properties Inc.",
+    "exchange": "NYSE",
+    "quantity": 1.0,
+    "avg_cost": 33.6747942,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "OEF",
+    "name": "iShares S&P 100 ETF",
+    "exchange": "NYSE",
+    "quantity": 15.4742,
+    "avg_cost": 456.36658252446006,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "TD.TO",
+    "name": "The Toronto-Dominion Bank",
+    "exchange": "TSX",
+    "quantity": 54.2623,
+    "avg_cost": 151.4200466990894,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "VCN.TO",
+    "name": "Vanguard Investments Canada Inc. - FTSE Canada All Capital Index ETF",
+    "exchange": "TSX",
+    "quantity": 20.0,
+    "avg_cost": 66.6,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "VFV.TO",
+    "name": "Vanguard Investments Canada Inc. - S&P 500 Index ETF",
+    "exchange": "TSX",
+    "quantity": 50.0,
+    "avg_cost": 167.28,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "VUN.TO",
+    "name": "Vanguard Investments Canada Inc. - U.S. Total Market Index ETF",
+    "exchange": "TSX",
+    "quantity": 38.0,
+    "avg_cost": 126.37,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "WFC",
+    "name": "Wells Fargo & Company",
+    "exchange": "NYSE",
+    "quantity": 14.0,
+    "avg_cost": 112.146794,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "XOEF",
+    "name": "iShares Trust - S&P 500 Ex S&P 100 ETF",
+    "exchange": "NYSE",
+    "quantity": 4.0,
+    "avg_cost": 34.3619884,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "XQQ.TO",
+    "name": "BlackRock Canada iShares NASDAQ 100 Index ETF CAD-Hedged",
+    "exchange": "TSX",
+    "quantity": 20.0,
+    "avg_cost": 62.379999999999995,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "XSP.TO",
+    "name": "BlackRock Asset Management Canada Limited - iShares Core S&P 500 Index ETF Cad-hedged",
+    "exchange": "TSX",
+    "quantity": 10.0,
+    "avg_cost": 69.78999999999999,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "XUU.TO",
+    "name": "BlackRock Canada iShares Core S&P U.S. Total Market Index ETF",
+    "exchange": "TSX",
+    "quantity": 20.0,
+    "avg_cost": 69.44,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ARM",
+    "name": "Arm Holdings plc",
+    "exchange": "NASDAQ",
+    "quantity": 27.9324,
+    "avg_cost": 384.40926279159686,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "AAPL",
+    "name": "Apple Inc",
+    "exchange": "NASDAQ",
+    "quantity": 10.0,
+    "avg_cost": 155.388,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "AMD",
+    "name": "Advanced Micro Devices Inc.",
+    "exchange": "NASDAQ",
+    "quantity": 20.0,
+    "avg_cost": 99.35900000000001,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ARM",
+    "name": "Arm Holdings plc",
+    "exchange": "NASDAQ",
+    "quantity": 2.3963,
+    "avg_cost": 417.6644951383382,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "USO",
+    "name": "United States Oil Fund",
+    "exchange": "NYSE",
+    "quantity": 20.0,
+    "avg_cost": 58.3755,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "EEMV",
+    "name": "iShares Inc. - MSCI Emerging Markets Min Vol Factor ETF",
+    "exchange": "BATS",
+    "quantity": 1.0623,
+    "avg_cost": 83.06609463312353,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GLDM",
+    "name": "SPDR Gold MiniShares Trust",
+    "exchange": "NYSE",
+    "quantity": 0.5804,
+    "avg_cost": 94.36367241398301,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "GSWO",
+    "name": "Goldman Sachs ActiveBeta\u00a0World Low Vol Plus Equity ETF",
+    "exchange": "BATS",
+    "quantity": 3.1142,
+    "avg_cost": 69.86706056129987,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "IEFA",
+    "name": "iShares Core MSCI EAFE ETF",
+    "exchange": "BATS",
+    "quantity": 2.1365,
+    "avg_cost": 115.46715519497515,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "QCN.TO",
+    "name": "MacKenzie Financial Corp. - Canadian Equity Index ETF",
+    "exchange": "TSX",
+    "quantity": 1.6186,
+    "avg_cost": 161.18592275309646,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "VTI",
+    "name": "Vanguard Group, Inc. - Vanguard Total Stock Market ETF",
+    "exchange": "NYSE",
+    "quantity": 1.1817,
+    "avg_cost": 405.9741293501255,
+    "currency": "USD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ZAG.TO",
+    "name": "BMO Aggregate Bond Index ETF",
+    "exchange": "TSX",
+    "quantity": 20.3302,
+    "avg_cost": 13.742230231661653,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ZCB.TO",
+    "name": "BMO Corporate Bond Index ETF CAD",
+    "exchange": "TSX",
+    "quantity": 8.0274,
+    "avg_cost": 47.99686075192466,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ZHY.TO",
+    "name": "BMO High Yield US Corporate Bond Hedged to CAD Index Fund",
+    "exchange": "TSX",
+    "quantity": 7.1878,
+    "avg_cost": 11.136881907105414,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  },
+  {
+    "symbol": "ZUAG.F.TO",
+    "name": "BMO US Aggregate Bond Index ETF Hedged",
+    "exchange": "TSX",
+    "quantity": 6.0892,
+    "avg_cost": 30.100834263942716,
+    "currency": "CAD",
+    "price": 0.0,
+    "source": "Imported"
+  }
+]

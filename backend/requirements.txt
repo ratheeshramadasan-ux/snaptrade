@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+psycopg2-binary
+confluent-kafka
+python-dotenv
+httpx
+pydantic-settings
+sqlalchemy-utils
+aioredis
+snaptrade-python-sdk
+yfinance
+

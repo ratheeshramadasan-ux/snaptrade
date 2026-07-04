@@ -1,0 +1,4 @@
+Account Name,Account Type,Account Classification,Account Number,Symbol,Exchange MIC,Name,Security Type,Quantity,Position Direction,Market Price,Market Price Currency,Book Value (CAD),Book Value Currency (CAD),Book Value (Native),Book Value Currency (Native),Market Value,Market Value Currency,Market Unrealized Return,Market Unrealized Return Currency
+Personal,Cash,Personal,12345,AAPL,XNAS,Apple Inc.,Equity,15.5,LONG,180.5,USD,2300.0,CAD,1700.0,USD,2797.75,USD,1097.75,USD
+Personal,Cash,Personal,12345,SUZLON,XNSE,Suzlon Energy,Equity,500.0,LONG,45.2,INR,22600.0,INR,22600.0,INR,22600.0,INR,0.0,INR
+Personal,Cash,Personal,12345,HIVE,XTSE,HIVE Digital Technologies,Equity,100.0,LONG,4.20,CAD,420.0,CAD,420.0,CAD,420.0,CAD,0.0,CAD

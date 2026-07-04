@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 40% 98%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 221.2 83.2% 53.3%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 210 40% 96.1%;
+  --secondary-foreground: 222.2 47.4% 11.2%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 210 40% 96.1%;
+  --accent-foreground: 222.2 47.4% 11.2%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 221.2 83.2% 53.3%;
+  --radius: 1rem;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-[#f4f6fa] text-slate-800 antialiased;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(210, 80%, 96%, 1) 0, transparent 40%), 
+    radial-gradient(at 50% 0%, hsla(220, 80%, 97%, 1) 0, transparent 40%), 
+    radial-gradient(at 100% 0%, hsla(230, 80%, 96%, 1) 0, transparent 40%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Outfit', sans-serif;
+}
+
+/* Premium Light Glass Styles */
+.glass {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.02);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 
+    0 10px 30px -10px rgba(15, 23, 42, 0.05), 
+    0 1px 3px rgba(15, 23, 42, 0.02),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.gradient-text {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600;
+}
+
+/* Institutional Indicators */
+.text-gain {
+  color: #10b981;
+}
+.text-loss {
+  color: #ef4444;
+}
+
+/* Glowing Border States (Translucent & Sleek) */
+.card-glow-bull {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+.card-glow-bull:hover, .card-glow-bull.active {
+  box-shadow: 0 12px 24px -10px rgba(16, 185, 129, 0.1), 0 0 0 1px rgba(16, 185, 129, 0.25) !important;
+  border-color: rgba(16, 185, 129, 0.35) !important;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.card-glow-defensive {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+.card-glow-defensive:hover, .card-glow-defensive.active {
+  box-shadow: 0 12px 24px -10px rgba(59, 130, 246, 0.1), 0 0 0 1px rgba(59, 130, 246, 0.25) !important;
+  border-color: rgba(59, 130, 246, 0.35) !important;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.card-glow-speculative {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+.card-glow-speculative:hover, .card-glow-speculative.active {
+  box-shadow: 0 12px 24px -10px rgba(168, 85, 247, 0.1), 0 0 0 1px rgba(168, 85, 247, 0.25) !important;
+  border-color: rgba(168, 85, 247, 0.35) !important;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.card-glow-etf {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+.card-glow-etf:hover, .card-glow-etf.active {
+  box-shadow: 0 12px 24px -10px rgba(99, 102, 241, 0.1), 0 0 0 1px rgba(99, 102, 241, 0.25) !important;
+  border-color: rgba(99, 102, 241, 0.35) !important;
+  background: rgba(255, 255, 255, 0.95);
+}
+
+/* Sidebar Active Glass Tinting */
+.sidebar-active-tint {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(99, 102, 241, 0.04));
+  border: 1px solid rgba(37, 99, 235, 0.12) !important;
+}
+
+/* Ticking Keyframes for Live Price Pulses */
+.tick-up-pulse {
+  animation: tickUp 0.6s ease-out;
+}
+.tick-down-pulse {
+  animation: tickDown 0.6s ease-out;
+}
+
+@keyframes tickUp {
+  0% { background-color: rgba(16, 185, 129, 0.2); }
+  100% { background-color: transparent; }
+}
+
+@keyframes tickDown {
+  0% { background-color: rgba(239, 68, 68, 0.2); }
+  100% { background-color: transparent; }
+}
+
+/* Telemetry Scanner Animations */
+.animate-radar {
+  animation: radar 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+@keyframes radar {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* Custom Scrollbars for High-Density Layouts */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Marquee scrolling for macro strip */
+@keyframes marquee {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 25s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
